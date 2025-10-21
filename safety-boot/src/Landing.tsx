@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { motion, useScroll, useSpring, useTransform, useMotionValue, useVelocity, useAnimationFrame } from "framer-motion";
+import { motion, useScroll, useSpring, useTransform, } from "framer-motion";
 import {
     ShieldCheck,
     Droplets,
@@ -12,11 +12,9 @@ import {
     ArrowRight,
     Sparkles,
     Factory,
-    Star,
     Zap,
     Target,
     Award,
-    Check,
     Clock,
     Users,
     TrendingUp,
@@ -36,9 +34,6 @@ const PRODUCT_NAME = "S3 SteelGuard Pro";
 const CONTACT_WHATSAPP = "https://wa.me/221770000000";
 const CONTACT_PHONE = "+221 77 000 00 00";
 const PRODUCT_IMG = "/images/chaussure1.png";
-
-const ACCENT_FROM = "from-sky-500";
-const ACCENT_TO = "to-indigo-600";
 
 export default function Landing() {
     const { scrollYProgress } = useScroll();
