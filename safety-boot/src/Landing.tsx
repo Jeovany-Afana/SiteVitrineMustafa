@@ -31,8 +31,8 @@ import {
 const BRAND_NAME = "SunuShield";
 const TAGLINE = "Chaussures de sécurité pro — confort, résistance, style.";
 const PRODUCT_NAME = "S3 SteelGuard Pro";
-const CONTACT_WHATSAPP = "https://wa.me/221770000000";
-const CONTACT_PHONE = "+221 77 000 00 00";
+const CONTACT_WHATSAPP = "https://wa.me/221769315441";
+const CONTACT_PHONE = "+221 76 931 54 41";
 const PRODUCT_IMG = "/images/chaussure1.png";
 
 export default function Landing() {
